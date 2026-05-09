@@ -1,0 +1,16 @@
+# Binaries
+backend/helixs
+supabase-cli
+
+# Frontend
+frontend/.next/
+frontend/node_modules/
+frontend/.env.local
+frontend/.env
+
+# Supabase
+supabase/.temp/
+
+# OS
+.DS_Store
+*.log
